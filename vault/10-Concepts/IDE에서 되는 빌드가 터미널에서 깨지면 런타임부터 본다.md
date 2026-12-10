@@ -9,8 +9,9 @@ publish: true
 lang: ko
 translation: en/10-Concepts/When-a-Build-Works-in-the-IDE-but-Fails-in-the-Terminal,-Check-the-Runtime-First
 created: 2026-11-21
-sources:
-  - "[[2026-08-15 백그라운드 에뮬 중지해줘 (b94a3c60)]]"
+sessions:
+  - b94a3c60
+sources: []
 ---
 
 ## 한 줄 요약
@@ -28,5 +29,5 @@ IDE는 자기가 번들한 런타임(JDK·Node·Python)을 쓰고, 터미널과 
 
 ## 출처
 
-- [[2026-08-15 백그라운드 에뮬 중지해줘 (b94a3c60)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 b94a3c60).
 - 관련: [[Windows PowerShell 실행 정책이 npm 전역 CLI를 차단한다]], [[프로젝트 메모리 디렉토리로 세션 간 컨텍스트를 잇는다]], [[Windows에서 bash를 거치는 경로·스크립트는 조용히 변형된다]]

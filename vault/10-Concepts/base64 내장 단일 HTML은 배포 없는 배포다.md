@@ -8,8 +8,9 @@ publish: true
 lang: ko
 translation: en/10-Concepts/A-Single-HTML-File-With-Base64-Assets-Is-Deployment-Without-a-Server
 created: 2026-08-04
-sources:
-  - "[[2026-07-17 command-namemodelcommand-name command-messagemodelcommand-me (0ac50409)]]"
+sessions:
+  - 0ac50409
+sources: []
 ---
 
 ## 한 줄 요약
@@ -27,5 +28,5 @@ sources:
 
 ## 출처
 
-- [[2026-07-17 command-namemodelcommand-name command-messagemodelcommand-me (0ac50409)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 0ac50409).
 - 관련: [[오프라인 HTML 사본에는 메타태그가 빠져 있을 수 있다]]

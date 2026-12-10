@@ -23,6 +23,7 @@ When the Read tool's PDF rendering fails (poppler missing), PyMuPDF (fitz) extra
 - Measured: only 28 of 76 pages were viewed as images — text extraction sufficed for the other 48.
 - Principle: reading every page as an image makes token cost proportional to document size; text-first + images-on-demand makes it proportional to what you actually need to see.
 - Caveat: text extraction can scramble structure (tables especially), so verify any extracted figure before quoting it.
+- Tile figure-heavy slides: 11 slide PDFs (192 pages) could not be read from text extraction alone. Only the pages that were needed were rendered and tiled with PIL into 34 PNG sheets of 2×2 pages, so each image showed four slides at once.
 
 ## Sources
 

@@ -8,8 +8,9 @@ publish: true
 lang: ko
 translation: en/10-Concepts/Let-the-LLM-Pick-Evidence-IDs-and-Let-Code-Fill-Quotes-and-Numbers
 created: 2026-11-21
-sources:
-  - "[[2026-11-03 ide_opened_fileThe user opened the file cUsersUSERDesktophan (cf9e06de)]]"
+sessions:
+  - cf9e06de
+sources: []
 ---
 
 ## 한 줄 요약
@@ -28,5 +29,5 @@ sources:
 
 ## 출처
 
-- [[2026-11-03 ide_opened_fileThe user opened the file cUsersUSERDesktophan (cf9e06de)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 cf9e06de).
 - 관련: [[LLM이 원자료 밖에서 쓴 문장은 따로 신고하게 한다]], [[PDF 표 추출값은 본문 대조 없이 신뢰하지 않는다]], [[출력을 강제하면 빈 답을 낼 길이 사라진다]]

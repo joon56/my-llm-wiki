@@ -8,8 +8,9 @@ publish: true
 lang: ko
 translation: en/10-Concepts/Small-LLM-Tool-Chaining-Is-Solved-by-Agent-Separation,-Not-Prompting
 created: 2026-07-26
-sources:
-  - "[[2026-07-14 Ollama 모델 다운로드 오류 해결 (d12979fc)]]"
+sessions:
+  - d12979fc
+sources: []
 ---
 
 ## 한 줄 요약
@@ -25,5 +26,5 @@ sources:
 
 ## 출처
 
-- [[2026-07-14 Ollama 모델 다운로드 오류 해결 (d12979fc)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 d12979fc).
 - 관련: [[프롬프트 과부하는 툴 호출 대신 텍스트 나레이션을 유발한다]]

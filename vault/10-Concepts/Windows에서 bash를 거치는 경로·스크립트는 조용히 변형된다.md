@@ -9,9 +9,11 @@ publish: true
 lang: ko
 translation: en/10-Concepts/Paths-and-Scripts-That-Pass-Through-Bash-on-Windows-Get-Silently-Mangled
 created: 2026-11-21
-sources:
-  - "[[2026-11-02 해당 폴거 정보 읽고 우리가 이번에 상시 커피챗을 개설하려는데 공식 웹에서 이를 받으려고 해. 루트 폴더에 (8597bfd5)]]"
-  - "[[2026-11-03 ide_opened_fileThe user opened the file cUsersUSERDesktophan (cf9e06de)]]"
+sessions:
+  - 43b3d498
+  - 8597bfd5
+  - cf9e06de
+sources: []
 ---
 
 ## 한 줄 요약
@@ -27,9 +29,10 @@ Windows의 Claude Code는 훅 명령과 Bash 도구 명령을 Git Bash로 실행
 - 같은 계열 — heredoc 백슬래시: Bash 도구에 heredoc으로 넘긴 스크립트에서 백슬래시가 반으로 줄어 정규식이 깨졌다. 따옴표 없는 구분자(`<<EOF`)가 `\\`를 `\`로 바꾸는 bash 동작과 일치한다.
 - 같은 계열 — 파싱·줄바꿈: 따옴표·특수문자가 섞인 인라인 heredoc 스크립트가 파싱 오류로 두 번 깨졌고, 작업 트리가 CRLF(`core.autocrlf=true`)인 저장소에서는 수정 스크립트의 줄바꿈이 두 번 깨졌다. 규칙: 새 파일은 LF로 써도 git이 정규화하고, 기존 CRLF 파일 패치는 Python `open(..., newline='')`로 열어 `\r\n`을 명시하며, heredoc에는 `\r\n`을 싣지 않는다.
 - 공통 해법: bash를 지나는 문자열은 경로라면 슬래시와 따옴표로, 스크립트·패치라면 파일 쓰기 도구로 파일을 만든 뒤 실행한다. 셸 인용 규칙을 거치지 않으니 세 증상이 함께 사라진다 — 셸 경계를 지나는 텍스트는 파일로 우회시키라는 cp949 함정의 교훈과 같은 패턴이다.
+- 같은 계열 — 코드 안의 `/c/...` 경로: 검증기 캐시 경로를 `/c/...` 꼴로 넘겼다가 `C:\c` 아래에 21MB 폴더가 생겼다. Git Bash는 명령 인자의 `/c/...`만 변환하고 스크립트 안의 문자열은 그대로 두므로, Windows 프로그램이 이를 현재 드라이브 기준 `C:\c\...`로 읽은 것으로 보인다(추정). 코드 안 경로는 `C:/...`로 쓴다.
 
 ## 출처
 
-- [[2026-11-02 해당 폴거 정보 읽고 우리가 이번에 상시 커피챗을 개설하려는데 공식 웹에서 이를 받으려고 해. 루트 폴더에 (8597bfd5)]]
-- [[2026-11-03 ide_opened_fileThe user opened the file cUsersUSERDesktophan (cf9e06de)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 8597bfd5, cf9e06de).
+- 비공개 Claude Code 세션 로그에서 보강 (세션 43b3d498).
 - 관련: [[플러그인 훅은 캐시 디렉토리에서 수동 실행해 진단한다]], [[fire-and-forget 훅은 침묵 실패한다]], [[Windows cp949 인코딩 함정 모음]]

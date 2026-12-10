@@ -8,8 +8,9 @@ publish: true
 lang: ko
 translation: en/10-Concepts/Windows-PowerShell-Execution-Policy-Blocks-npm-Global-CLIs
 created: 2026-07-26
-sources:
-  - "[[2026-07-03 Claude에서 caveman skill 사용하기 (cf5f7202)]]"
+sessions:
+  - cf5f7202
+sources: []
 ---
 
 ## 한 줄 요약
@@ -29,5 +30,5 @@ npm 전역 설치한 CLI가 PowerShell에서 "이 시스템에서 스크립트�
 
 ## 출처
 
-- [[2026-07-03 Claude에서 caveman skill 사용하기 (cf5f7202)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 cf5f7202).
 - 관련: [[파괴적 스크립트는 백업 생성 여부를 즉시 검증해야 한다]] (Windows 도구 체인 함정)

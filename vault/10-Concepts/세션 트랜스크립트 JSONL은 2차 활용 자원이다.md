@@ -9,9 +9,10 @@ publish: true
 lang: ko
 translation: en/10-Concepts/Session-Transcript-JSONL-Is-a-Reusable-Asset
 created: 2026-08-04
-sources:
-  - "[[2026-07-14 agentmemory라는 skill 사용법 알려줘 (f2bdfc8c)]]"
-  - "[[2026-11-06 ide_opened_fileThe user opened the file cUsersUSERDesktop모프 (bff996c4)]]"
+sessions:
+  - f2bdfc8c
+  - bff996c4
+sources: []
 ---
 
 ## 한 줄 요약
@@ -32,6 +33,5 @@ Claude Code가 `~/.claude/projects/` 아래에 남기는 세션 JSONL은 단순 
 
 ## 출처
 
-- [[2026-07-14 agentmemory라는 skill 사용법 알려줘 (f2bdfc8c)]]
-- [[2026-11-06 ide_opened_fileThe user opened the file cUsersUSERDesktop모프 (bff996c4)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 f2bdfc8c, bff996c4).
 - 관련: [[문서에 없는 기능은 설치된 소스를 grep해서 찾는다]]

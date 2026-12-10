@@ -9,9 +9,10 @@ publish: true
 lang: ko
 translation: en/10-Concepts/Grep-Installed-Sources-for-Undocumented-APIs
 created: 2026-08-04
-sources:
-  - "[[2026-07-14 agentmemory라는 skill 사용법 알려줘 (f2bdfc8c)]]"
-  - "[[2026-11-06 ide_opened_fileThe user opened the file cUsersUSERDesktop모프 (bff996c4)]]"
+sessions:
+  - f2bdfc8c
+  - bff996c4
+sources: []
 ---
 
 ## 한 줄 요약
@@ -30,6 +31,5 @@ sources:
 
 ## 출처
 
-- [[2026-07-14 agentmemory라는 skill 사용법 알려줘 (f2bdfc8c)]]
-- [[2026-11-06 ide_opened_fileThe user opened the file cUsersUSERDesktop모프 (bff996c4)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 f2bdfc8c, bff996c4).
 - 관련: [[세션 트랜스크립트 JSONL은 2차 활용 자원이다]]

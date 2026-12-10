@@ -9,8 +9,9 @@ publish: true
 lang: ko
 translation: en/10-Concepts/Verify-RLS-and-Triggers-on-a-Real-Engine-Even-Without-DB-Access
 created: 2026-11-21
-sources:
-  - "[[2026-11-02 해당 폴거 정보 읽고 우리가 이번에 상시 커피챗을 개설하려는데 공식 웹에서 이를 받으려고 해. 루트 폴더에 (8597bfd5)]]"
+sessions:
+  - 8597bfd5
+sources: []
 ---
 
 ## 한 줄 요약
@@ -28,5 +29,5 @@ sources:
 
 ## 출처
 
-- [[2026-11-02 해당 폴거 정보 읽고 우리가 이번에 상시 커피챗을 개설하려는데 공식 웹에서 이를 받으려고 해. 루트 폴더에 (8597bfd5)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 8597bfd5).
 - 관련: [[RLS에 기댄 무필터 쿼리는 관리자 계정에서 샌다]], [[SQL 스크립트는 트랜잭션으로 감싸야 첫 에러가 드러난다]]

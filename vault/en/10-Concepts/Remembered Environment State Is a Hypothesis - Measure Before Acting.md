@@ -24,8 +24,10 @@ Agent memory, the user's recollection, and numbers the user quotes are all hypot
 - Principle 1: when recording an environment fact in memory, write how it was applied (one-off flag / persistent setting / manual step) next to the state. A one-off action is not a state.
 - Principle 2: before changing the environment based on memory or a user's statement, confirm with a one-line measurement (`npm config get cache`, `Get-PSDrive`). Memory tells you where to look; measurement decides what is true.
 - Principle 3: a "not found" report lists where you checked and what you could not check. Here the report disclosed that a full search by model-file extensions was stopped for time, so "not found" was not overstated.
+- A decision is not a state: an external service the user had decided to restore was still paused when it was looked up by DNS again at the final handoff ([[Free-Tier Backends Pause When Idle - Recheck External Services Right Before a Demo]]).
+- A folder being there does not mean the environment is alive: returning to the work a few days later, a temp-folder cleanup had removed only the virtual environment's python.exe (site-packages was still there). Tool paths were measured first, the environment was recreated with the same version, and imports were confirmed. Prevention: [[Keep Re-Runnable Scripts Out of Session Temp Folders]].
 
 ## Sources
 
 - Distilled from private Claude Code session logs (not published).
-- Related: [[Bridge Sessions With a Project Memory Directory]], [[Passed Deadlines Get Extended - Schedule Facts Need Re-Verification]], [[Space Freed by Deleting Comes Back - Relocate Where It Accumulates]]
+- Related: [[Bridge Sessions With a Project Memory Directory]], [[Passed Deadlines Get Extended - Schedule Facts Need Re-Verification]], [[Space Freed by Deleting Comes Back - Relocate Where It Accumulates]], [[Free-Tier Backends Pause When Idle - Recheck External Services Right Before a Demo]], [[Keep Re-Runnable Scripts Out of Session Temp Folders]]

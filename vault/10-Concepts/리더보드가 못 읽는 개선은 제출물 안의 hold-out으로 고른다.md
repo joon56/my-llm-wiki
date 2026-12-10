@@ -9,8 +9,9 @@ publish: true
 lang: ko
 translation: en/10-Concepts/Select-Improvements-the-Leaderboard-Cannot-Read-With-an-In-Submission-Holdout
 created: 2026-11-21
-sources:
-  - "[[2026-11-08 ide_opened_fileThe user opened the file cUsersUSERDesktopSim (b8b9cbba)]]"
+sessions:
+  - b8b9cbba
+sources: []
 ---
 
 ## 한 줄 요약
@@ -29,5 +30,5 @@ sources:
 
 ## 출처
 
-- [[2026-11-08 ide_opened_fileThe user opened the file cUsersUSERDesktopSim (b8b9cbba)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 b8b9cbba).
 - 관련: [[리더보드 눈금보다 작은 효과는 제출해도 읽히지 않는다]], [[train-val 지표 갭이 과적합의 신호다]], [[증강한 회차는 정보를 늘리지 않는다 — 시뮬레이션은 코드 점검용이다]]

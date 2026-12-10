@@ -23,6 +23,7 @@ In a serverless localStorage app, updating seed data safely requires a **seed ve
   - Mixed fields (notes the author pre-fills but the user may edit): **guard before overwriting** — e.g. replace only if the new phrasing isn't already present.
 - Migrations run cumulatively, so each function must be idempotent and safe starting from any older state. Look items up by id and skip silently when missing (the user may have deleted them).
 - In domains where content corrections are frequent (tracking external schedules, for example), this pattern turns "fix the seed, bump the version" into a safe routine.
+- Verify the guard's condition string itself: an "only replace if it still says the old wording" guard works only if that exact string appears in the previous seed's source; otherwise the migration silently changes nothing. All three guards were confirmed against the previous version's source before committing.
 
 ## Sources
 

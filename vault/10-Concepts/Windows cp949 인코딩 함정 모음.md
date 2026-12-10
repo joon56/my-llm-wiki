@@ -8,11 +8,12 @@ publish: true
 lang: ko
 translation: en/10-Concepts/Windows-cp949-Encoding-Pitfalls
 created: 2026-08-04
-sources:
-  - "[[2026-07-11 command-namemodelcommand-name command-messagemodelcommand-me (907a6c84)]]"
-  - "[[2026-10-02 최근 문서들을 확인해보면 알겠지만, 몇주 전부터 코어 인원도 운영진 회의 시간에 올 수 있게 되었어. 원래도 (b0e5f24a)]]"
-  - "[[2026-11-06 ide_opened_fileThe user opened the file cUsersUSERDesktop모프 (bff996c4)]]"
-  - "[[2026-11-12 정보보안 과제 2(AES)를 시작해. 1) 루트의 CLAUDE.md, 과제_진행_플레이북.md, 과제_공통_ (669db9d1)]]"
+sessions:
+  - 907a6c84
+  - b0e5f24a
+  - bff996c4
+  - 669db9d1
+sources: []
 ---
 
 ## 한 줄 요약
@@ -32,8 +33,5 @@ sources:
 
 ## 출처
 
-- [[2026-07-11 command-namemodelcommand-name command-messagemodelcommand-me (907a6c84)]]
-- [[2026-10-02 최근 문서들을 확인해보면 알겠지만, 몇주 전부터 코어 인원도 운영진 회의 시간에 올 수 있게 되었어. 원래도 (b0e5f24a)]]
-- [[2026-11-06 ide_opened_fileThe user opened the file cUsersUSERDesktop모프 (bff996c4)]]
-- [[2026-11-12 정보보안 과제 2(AES)를 시작해. 1) 루트의 CLAUDE.md, 과제_진행_플레이북.md, 과제_공통_ (669db9d1)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 907a6c84, b0e5f24a, bff996c4, 669db9d1).
 - 관련: [[Windows PowerShell 실행 정책이 npm 전역 CLI를 차단한다]], [[붙여넣기 이식성은 빈 프로젝트와 인코딩 매트릭스로 검증한다]]

@@ -7,8 +7,9 @@ publish: true
 lang: ko
 translation: en/10-Concepts/gitignore-Does-Not-Stop-Already-Tracked-Files
 created: 2026-07-26
-sources:
-  - "[[2026-07-15 ide_opened_fileThe user opened the file chealthcareCLAUDE.md (e0e1d313)]]"
+sessions:
+  - e0e1d313
+sources: []
 ---
 
 ## 한 줄 요약
@@ -25,4 +26,4 @@ sources:
 
 ## 출처
 
-- [[2026-07-15 ide_opened_fileThe user opened the file chealthcareCLAUDE.md (e0e1d313)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 e0e1d313).

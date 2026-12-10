@@ -8,8 +8,9 @@ publish: true
 lang: ko
 translation: en/10-Concepts/Remove-PDF-PII-With-True-Redaction,-Not-Overlays
 created: 2026-08-04
-sources:
-  - "[[2026-07-11 command-namemodelcommand-name command-messagemodelcommand-me (907a6c84)]]"
+sessions:
+  - 907a6c84
+sources: []
 ---
 
 ## 한 줄 요약
@@ -26,5 +27,5 @@ PDF에서 전화번호·이메일을 지울 때 검은 박스를 덮는 것(오�
 
 ## 출처
 
-- [[2026-07-11 command-namemodelcommand-name command-messagemodelcommand-me (907a6c84)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 907a6c84).
 - 관련: [[공개 전환 전 개인정보·라이선스 스위프 체크리스트]]

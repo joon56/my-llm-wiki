@@ -3,6 +3,9 @@ title: Obsidian LLM 위키 구축 가이드
 tags:
   - moc
   - meta/guide
+publish: true
+lang: ko
+translation: en/99-Meta/Obsidian-LLM-Wiki-Setup-Guide
 created: 2026-07-26
 ---
 

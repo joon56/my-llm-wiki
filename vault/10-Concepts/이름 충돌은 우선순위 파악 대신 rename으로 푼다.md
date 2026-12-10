@@ -8,9 +8,10 @@ publish: true
 lang: ko
 translation: en/10-Concepts/Resolve-Name-Collisions-by-Renaming,-Not-Priority-Testing
 created: 2026-08-04
-sources:
-  - "[[2026-07-15 claude-code-skills-guide.md 읽고, 지금 설치 안 된 taste-skill Matt P (4a82016f)]]"
-  - "[[2026-10-02 최근 문서들을 확인해보면 알겠지만, 몇주 전부터 코어 인원도 운영진 회의 시간에 올 수 있게 되었어. 원래도 (b0e5f24a)]]"
+sessions:
+  - 4a82016f
+  - b0e5f24a
+sources: []
 ---
 
 ## 한 줄 요약
@@ -29,6 +30,5 @@ sources:
 
 ## 출처
 
-- [[2026-07-15 claude-code-skills-guide.md 읽고, 지금 설치 안 된 taste-skill Matt P (4a82016f)]]
-- [[2026-10-02 최근 문서들을 확인해보면 알겠지만, 몇주 전부터 코어 인원도 운영진 회의 시간에 올 수 있게 되었어. 원래도 (b0e5f24a)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 4a82016f, b0e5f24a).
 - 관련: [[서드파티 설치는 dry-run과 install-state 기준으로 다룬다]]

@@ -8,8 +8,9 @@ publish: true
 lang: ko
 translation: en/10-Concepts/Finalize-Model-Choice-by-Measuring-on-Your-Own-Data-and-GPU,-Not-Public-Benchmarks
 created: 2026-11-21
-sources:
-  - "[[2026-11-03 ide_opened_fileThe user opened the file cUsersUSERDesktophan (cf9e06de)]]"
+sessions:
+  - cf9e06de
+sources: []
 ---
 
 ## 한 줄 요약
@@ -28,5 +29,5 @@ sources:
 
 ## 출처
 
-- [[2026-11-03 ide_opened_fileThe user opened the file cUsersUSERDesktophan (cf9e06de)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 cf9e06de).
 - 관련: [[리더보드 제출은 사전등록된 실험이다]], [[출력을 강제하면 빈 답을 낼 길이 사라진다]], [[합성 입력 테스트 통과는 실사용 준비 완료가 아니다]]

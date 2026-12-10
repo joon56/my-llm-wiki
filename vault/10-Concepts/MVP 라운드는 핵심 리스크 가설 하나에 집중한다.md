@@ -7,8 +7,9 @@ publish: true
 lang: ko
 translation: en/10-Concepts/Each-MVP-Round-Tests-One-Core-Risk-Hypothesis
 created: 2026-07-26
-sources:
-  - "[[2026-06-26 비대면 행동교정 MVP의 기술 적용 방안 (61190b45)]]"
+sessions:
+  - 61190b45
+sources: []
 ---
 
 ## 한 줄 요약
@@ -24,5 +25,5 @@ MVP 한 라운드는 **검증할 리스크 가설을 하나로** 좁혀야 한�
 
 ## 출처
 
-- [[2026-06-26 비대면 행동교정 MVP의 기술 적용 방안 (61190b45)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 61190b45).
 - 관련: [[직접 측정 불가능한 현상은 간접 신호 조합으로 역추론한다]]

@@ -8,9 +8,10 @@ publish: true
 lang: ko
 translation: en/10-Concepts/The-Train-Validation-Metric-Gap-Signals-Overfitting
 created: 2026-08-04
-sources:
-  - "[[2026-07-09 분석은 목요일 강의한 딥러닝 코드를 이용해서, 일부 하이퍼파라메터 및 데이터 입력 부분만 고치고, 세부적인 (acd3615e)]]"
-  - "[[2026-07-09 command-nameclearcommand-name command-messageclearcommand-me (53e8d9be)]]"
+sessions:
+  - acd3615e
+  - 53e8d9be
+sources: []
 ---
 
 ## 한 줄 요약
@@ -28,6 +29,5 @@ train AUC와 val AUC의 갭이 과적합 진단의 1차 지표다 — baseline�
 
 ## 출처
 
-- [[2026-07-09 분석은 목요일 강의한 딥러닝 코드를 이용해서, 일부 하이퍼파라메터 및 데이터 입력 부분만 고치고, 세부적인 (acd3615e)]]
-- [[2026-07-09 command-nameclearcommand-name command-messageclearcommand-me (53e8d9be)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 acd3615e, 53e8d9be).
 - 관련: [[피처는 다 넣으면 진다 — 그룹 ablation과 상보성]]

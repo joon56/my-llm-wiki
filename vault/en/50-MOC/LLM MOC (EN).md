@@ -63,6 +63,11 @@ Entry points by topic. As concept notes accumulate, they get sorted and linked h
 - [[Messenger Transfers Change Video FPS - Verify Frames Against a Filmed Clock]]
 - [[Check Field Data Per Trial Before Leaving the Site]]
 - [[Mark Sensor Recordings With Body Actions, Not Device Handling]]
+- [[After Seeing Results, Change the Framing, Not the Verdicts]]
+- [[Timing Between On-Screen Markers Is Off by Parallax - Put Markers on the Line of Motion]]
+- [[A Sign-Only Verdict Flips on a Single Input Near Zero]]
+- [[Borrowed Public Data Is an Application Example, Not Validation]]
+- [[The Response Unit of a Form Decides the Sheet Shape and Post-Processing]]
 
 ## Dev — Security
 
@@ -96,6 +101,13 @@ Entry points by topic. As concept notes accumulate, they get sorted and linked h
 - [[A Successful Push Does Not Prove Auth and Deployment Are Fine]]
 - [[Tie Server Writes to User-Intent Events, Not Value Changes]]
 - [[In a Cache-First Listener, Absence Is Unconfirmed Until the Server Answers]]
+- [[Check Generated Quotes Against the PDF Text Layer, Then Eyeball Only the Misses]]
+- [[Attribute a System Alert by Its Logged Actor, Time, Path and Privilege]]
+- [[Korean Mid-Word Line Breaks in PPTX Are Set by the lang Attribute, Not eaLnBrk]]
+- [[Free-Tier Backends Pause When Idle - Recheck External Services Right Before a Demo]]
+- [[Simulate Dependency Outages for Deliverables That Must Run on Another Machine]]
+- [[Prove Non-Regression Between Versions With Fingerprints of the Previous Data Subset]]
+- [[A Check With No Output Is Not a Pass - Prove the Checker With a Planted Error]]
 
 ## Dev — Architecture
 
@@ -121,6 +133,11 @@ Entry points by topic. As concept notes accumulate, they get sorted and linked h
 - [[First-Contact Exercises Add One Concept to a Demonstrated Pattern]]
 - [[Anchor Beginner Explanations in What They Can Try Now, Not Future Payoff]]
 - [[Procedures Need Their Reasons to Be Applied Correctly in the Field]]
+- [[Check the Promises in Forms and Documents Against Actual Use and Get Them Confirmed]]
+- [[When Numbering Systems Overlap, Label the Kind of Every Number You Cite]]
+- [[Explain in the Source Notation and Coin No New Names]]
+- [[Derive Anticipated Questions From What the Questioner Actually Sees]]
+- [[Time a Talk by the Syllable Count of Its Script and Cut Definitions First]]
 
 ## Research & Writing
 
@@ -128,6 +145,9 @@ Entry points by topic. As concept notes accumulate, they get sorted and linked h
 - [[Joint Test Significance Is Not the Same as Individual Coefficient Significance]]
 - [[Photo Conventions for Academic and Big Tech Career Documents Abroad]]
 - [[Port Psychometric Instruments by Behavioral Proxies, Not Item Translation]]
+- [[Recompute Every Transcribed Number From Raw Values - Separate Rounding Drift From Real Errors]]
+- [[When a Published Number Disagrees With the Data, Fix the Sentence, Not the Data]]
+- [[Make Each Claim Only as Strong as the Sources a Reader Can Check]]
 
 ## Product & MVP
 
@@ -136,6 +156,7 @@ Entry points by topic. As concept notes accumulate, they get sorted and linked h
 - [[Judge Tool Overlap by Output Type, Not Category Labels]]
 - [[Review Capacity-Based Matching Plans for Failure States and Demand Dilution First]]
 - [[Record Deliberate Omissions and Their Reasons Next to the Code]]
+- [[Numbers and Examples in a Concept Demo Follow Evidence Rules]]
 
 ## Tools
 
@@ -175,6 +196,7 @@ Entry points by topic. As concept notes accumulate, they get sorted and linked h
 - [[Same-URL Artifact Redeployment Enables Incremental Approval]]
 - [[Codify Constraints as Forbidden-Allowed Lists Before Work]]
 - [[superpowers Is a Work Habit, GSD Is a Project Framework]]
+- [[Keep Re-Runnable Scripts Out of Session Temp Folders]]
 
 ## Working With Agents
 
@@ -189,6 +211,13 @@ Entry points by topic. As concept notes accumulate, they get sorted and linked h
 - [[Make the LLM Flag Every Sentence Written Beyond the Source Material]]
 - [[When Agent-Driven Research Stalls, Measure the Handoff Structure First]]
 - [[Verify Round-Trip Identity Before Extracting Text for Human Edits]]
+- [[Parallel Forks Copy the Parent Context and Model but Share One Quota]]
+- [[Parallel-Written Sections Pass Alone Yet Contradict Each Other - Collect Cross-Boundary Claims]]
+- [[Verify Backstage and Leave Only the Conclusion in the Deliverable]]
+- [[When Handing Over an Exemplar, Name What to Copy and What Not To]]
+- [[Log and Revert Every Trace a Demo Leaves in a Shared Live Environment]]
+- [[Write Your Share of Agent-Assisted Work From a Provenance-Labeled Record Ledger]]
+- [[Merging Requirements Across Targets Erases the Line Between Required and Optional]]
 
 ## Automation & Pipelines
 
@@ -201,3 +230,4 @@ Entry points by topic. As concept notes accumulate, they get sorted and linked h
 - [[Read Large PDFs Token-Efficiently With a PyMuPDF Fallback]]
 - [[Let the LLM Pick Evidence IDs and Let Code Fill Quotes and Numbers]]
 - [[Decide Whether Work Was Done by Back-Referencing Outputs, Not Status Flags]]
+- [[For Bulk Screenshots, Launch the Browser Once and Capture Over CDP]]

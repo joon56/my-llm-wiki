@@ -25,6 +25,7 @@ On Windows, Claude Code runs hook commands and Bash-tool commands through Git Ba
 - Same family, heredoc backslashes: in a script passed to the Bash tool through a heredoc, backslashes were halved and a regex broke. This matches bash's handling of an unquoted delimiter (`<<EOF`), which turns `\\` into `\`.
 - Same family, parsing and line endings: inline heredoc scripts containing quotes and special characters failed to parse twice, and in a repo whose working tree is CRLF (`core.autocrlf=true`) patch scripts broke line endings twice. Rules: new files can be written with LF because git normalizes them; patch existing CRLF files from Python with `open(..., newline='')` and explicit `\r\n`; never carry `\r\n` through a heredoc.
 - Common fix: for anything that crosses bash, write paths with forward slashes and quotes, and write scripts and patches to a file with a file-writing tool before running them. Skipping the shell's quoting rules removes all three symptoms at once — the same lesson as the cp949 pitfalls: route text around shell boundaries through files.
+- Same family, `/c/...` paths inside code: passing a validator's cache path in `/c/...` form created a 21 MB folder under `C:\c`. Git Bash converts `/c/...` only in command arguments and leaves strings inside a script alone, so the Windows program apparently read it as `C:\c\...` on the current drive (presumed). Inside code, write paths as `C:/...`.
 
 ## Sources
 

@@ -11,6 +11,7 @@ created: 2026-07-26
 A personal wiki that distills and accumulates knowledge gained from learning and using LLMs.
 
 - [[LLM MOC (EN)|LLM MOC]] — a map of topics
+- [[Obsidian LLM Wiki Setup Guide]] — how this wiki was built
 - Recently added concepts appear in the explorer on the left.
 
 ---

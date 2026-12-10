@@ -9,8 +9,9 @@ publish: true
 lang: ko
 translation: en/10-Concepts/GPU-Hours-Set-Cloud-GPU-Cost---Let-the-Prepaid-Balance-Stop-Unattended-Runs
 created: 2026-11-21
-sources:
-  - "[[2026-10-26 현재 나는 NeurIPS 2026 Competition AIMO Interpretability Challen (37f87da4)]]"
+sessions:
+  - 37f87da4
+sources: []
 ---
 
 ## 한 줄 요약
@@ -30,5 +31,5 @@ sources:
 
 ## 출처
 
-- [[2026-10-26 현재 나는 NeurIPS 2026 Competition AIMO Interpretability Challen (37f87da4)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 37f87da4).
 - 관련: [[데몬 생명주기와 데이터 영속성은 분리된다]], [[백그라운드 실행으로 ML 실험을 병렬화한다]]

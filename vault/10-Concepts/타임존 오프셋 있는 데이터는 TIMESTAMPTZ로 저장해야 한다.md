@@ -7,10 +7,11 @@ publish: true
 lang: ko
 translation: en/10-Concepts/Store-Timezone-Offset-Data-as-TIMESTAMPTZ
 created: 2026-07-26
-sources:
-  - "[[2026-07-16 ide_opened_fileThe user opened the file chealthcaredocsDATA_ (261ec49a)]]"
-  - "[[2026-11-08 ide_opened_fileThe user opened the file cUsersUSERDesktopwal (3a852e2e)]]"
-  - "[[2026-11-20 내일(1121) 실험 2·3 현장 데이터 점검을 이 세션에서 한다. .handoffHANDOFF_1121.m (1b699272)]]"
+sessions:
+  - 261ec49a
+  - 3a852e2e
+  - 1b699272
+sources: []
 ---
 
 ## 한 줄 요약
@@ -27,7 +28,5 @@ sources:
 
 ## 출처
 
-- [[2026-07-16 ide_opened_fileThe user opened the file chealthcaredocsDATA_ (261ec49a)]]
-- [[2026-11-08 ide_opened_fileThe user opened the file cUsersUSERDesktopwal (3a852e2e)]]
-- [[2026-11-20 내일(1121) 실험 2·3 현장 데이터 점검을 이 세션에서 한다. .handoffHANDOFF_1121.m (1b699272)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 261ec49a, 3a852e2e, 1b699272).
 - 관련: [[SQL 스크립트는 트랜잭션으로 감싸야 첫 에러가 드러난다]]

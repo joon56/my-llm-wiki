@@ -8,9 +8,10 @@ publish: true
 lang: ko
 translation: en/10-Concepts/Never-Trust-PDF-Table-Extraction-Without-Cross-Checking-the-Prose
 created: 2026-07-26
-sources:
-  - "[[2026-07-25 I need an English write-up of a research paper of mine, for (fce4a47b)]]"
-  - "[[2026-11-12 정보보안 과제 2(AES)를 시작해. 1) 루트의 CLAUDE.md, 과제_진행_플레이북.md, 과제_공통_ (669db9d1)]]"
+sessions:
+  - fce4a47b
+  - 669db9d1
+sources: []
 ---
 
 ## 한 줄 요약
@@ -28,5 +29,4 @@ pdftotext 같은 PDF 텍스트 추출 도구는 표(table)의 열을 뒤섞는�
 
 ## 출처
 
-- [[2026-07-25 I need an English write-up of a research paper of mine, for (fce4a47b)]]
-- [[2026-11-12 정보보안 과제 2(AES)를 시작해. 1) 루트의 CLAUDE.md, 과제_진행_플레이북.md, 과제_공통_ (669db9d1)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 fce4a47b, 669db9d1).

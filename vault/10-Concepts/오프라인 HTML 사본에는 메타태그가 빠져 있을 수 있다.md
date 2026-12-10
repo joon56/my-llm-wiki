@@ -8,8 +8,9 @@ publish: true
 lang: ko
 translation: en/10-Concepts/Offline-HTML-Copies-May-Lack-Required-Meta-Tags
 created: 2026-08-04
-sources:
-  - "[[2026-07-17 command-namemodelcommand-name command-messagemodelcommand-me (0ac50409)]]"
+sessions:
+  - 0ac50409
+sources: []
 ---
 
 ## 한 줄 요약
@@ -27,5 +28,5 @@ Artifact 발행 파이프라인은 `<meta charset>`·viewport를 자동 주입�
 
 ## 출처
 
-- [[2026-07-17 command-namemodelcommand-name command-messagemodelcommand-me (0ac50409)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 0ac50409).
 - 관련: [[base64 내장 단일 HTML은 배포 없는 배포다]]

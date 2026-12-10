@@ -9,8 +9,9 @@ publish: true
 lang: ko
 translation: en/10-Concepts/Compare-Tool-Profiles-by-Install-Plan-Diff,-Not-Module-Names
 created: 2026-08-04
-sources:
-  - "[[2026-07-15 claude-code-skills-guide.md 읽고, 지금 설치 안 된 taste-skill Matt P (4a82016f)]]"
+sessions:
+  - 4a82016f
+sources: []
 ---
 
 ## 한 줄 요약
@@ -28,5 +29,5 @@ minimal vs developer 같은 프로필 선택은 모듈 이름을 읽고 감으�
 
 ## 출처
 
-- [[2026-07-15 claude-code-skills-guide.md 읽고, 지금 설치 안 된 taste-skill Matt P (4a82016f)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 4a82016f).
 - 관련: [[서드파티 설치는 dry-run과 install-state 기준으로 다룬다]]

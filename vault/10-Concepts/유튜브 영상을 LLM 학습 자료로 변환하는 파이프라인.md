@@ -8,8 +8,9 @@ publish: true
 lang: ko
 translation: en/10-Concepts/A-Pipeline-That-Turns-YouTube-Videos-Into-LLM-Readable-Material
 created: 2026-08-04
-sources:
-  - "[[2026-07-17 command-namemodelcommand-name command-messagemodelcommand-me (0ac50409)]]"
+sessions:
+  - 0ac50409
+sources: []
 ---
 
 ## 한 줄 요약
@@ -27,5 +28,5 @@ sources:
 
 ## 출처
 
-- [[2026-07-17 command-namemodelcommand-name command-messagemodelcommand-me (0ac50409)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 0ac50409).
 - 관련: [[멀티소스 문서화는 소스별 학습 후 차분 병합으로 한다]]

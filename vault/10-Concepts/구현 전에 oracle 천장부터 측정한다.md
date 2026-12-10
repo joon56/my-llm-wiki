@@ -8,12 +8,13 @@ publish: true
 lang: ko
 translation: en/10-Concepts/Measure-the-Oracle-Ceiling-Before-Implementing
 created: 2026-10-05
-sources:
-  - "[[2026-09-10 docsstatus.md 읽고 이어서 하자 (1139a275)]]"
-  - "[[2026-08-30 해당 competition 등을 하는데 다양한 방법이 있다고 들었어. 클로드와 같은 노코드툴로 하는 법이나 (6b3d1fc2)]]"
-  - "[[2026-11-07 pasted_content id=0f42 이 작업 폴더(walk-music 저장소)에서 일해 줘. 먼저 CL (8c02e93f)]]"
-  - "[[2026-11-08 ide_opened_fileThe user opened the file cUsersUSERDesktopwal (3a852e2e)]]"
-  - "[[2026-11-08 ide_opened_fileThe user opened the file cUsersUSERDesktopSim (b8b9cbba)]]"
+sessions:
+  - 1139a275
+  - 6b3d1fc2
+  - 8c02e93f
+  - 3a852e2e
+  - b8b9cbba
+sources: []
 ---
 
 ## 한 줄 요약
@@ -34,9 +35,5 @@ sources:
 
 ## 출처
 
-- [[2026-09-10 docsstatus.md 읽고 이어서 하자 (1139a275)]]
-- [[2026-08-30 해당 competition 등을 하는데 다양한 방법이 있다고 들었어. 클로드와 같은 노코드툴로 하는 법이나 (6b3d1fc2)]]
-- [[2026-11-07 pasted_content id=0f42 이 작업 폴더(walk-music 저장소)에서 일해 줘. 먼저 CL (8c02e93f)]]
-- [[2026-11-08 ide_opened_fileThe user opened the file cUsersUSERDesktopwal (3a852e2e)]]
-- [[2026-11-08 ide_opened_fileThe user opened the file cUsersUSERDesktopSim (b8b9cbba)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 1139a275, 6b3d1fc2, 8c02e93f, 3a852e2e, b8b9cbba).
 - 관련: [[리더보드 제출은 사전등록된 실험이다]], [[노브 추가보다 모델 클래스 교체가 점수를 낸다]], [[리더보드 눈금보다 작은 효과는 제출해도 읽히지 않는다]]

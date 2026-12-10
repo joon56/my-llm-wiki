@@ -8,10 +8,12 @@ publish: true
 lang: ko
 translation: en/10-Concepts/DOM-Measurements-Outrank-Visual-Overflow-Judgments
 created: 2026-07-26
-sources:
-  - "[[2026-07-16 command-nameclearcommand-name command-messageclearcommand-me (224d8bea)]]"
-  - "[[2026-11-02 해당 폴거 정보 읽고 우리가 이번에 상시 커피챗을 개설하려는데 공식 웹에서 이를 받으려고 해. 루트 폴더에 (8597bfd5)]]"
-  - "[[2026-11-06 ide_opened_fileThe user opened the file cUsersUSERDesktop모프 (bff996c4)]]"
+sessions:
+  - 1b699272
+  - bff996c4
+  - 224d8bea
+  - 8597bfd5
+sources: []
 ---
 
 ## 한 줄 요약
@@ -27,10 +29,11 @@ sources:
 - 시각 버그도 실패하는 측정 검사부터 만든다: 수정 전 DOM 기준선 검사로 겹침 3장·가림 10장을 실패로 잡고, 수정 후 0장이 된 것을 배포 뒤 운영 URL에서 다시 확인했다. UX 진단도 수치로 했다(하위 페이지 히어로 360px 때문에 본문이 524px에서 시작, 9~11px 글자 지정 39곳). 단, 이미지 압축 화질처럼 수치가 품질을 대변하지 못하는 항목은 화면으로 따로 본다.
 - Android에서도 같다: 색 선택 링이 스크린샷에 안 보였지만 `uiautomator dump`로는 checked=true였다. 상태는 정상이니 렌더링 문제(배경 틴트가 링까지 칠함)로 범위가 좁혀졌고, 링을 foreground로 옮겨 해결했다.
 - 자동화가 만든 가짜 버그도 있다: 스크린샷 3장이 전부 상세 화면이라 '뒤로 가기 버그'를 의심했지만, 실제로는 터치 모드 복귀용 좌표 탭이 스크롤된 홈의 카드를 다시 연 것이었다(이후 좌표 대신 resource id로 탭). 검은 화면도 크래시가 아니라 화면 전환 중의 프레임이었다.
+- 슬라이드도 측정으로 맞춘다: HTML 슬라이드는 쪽마다 채움 비율을 재서 글·표·식 크기를 자동으로 키우거나 줄였다(채움 78–100%, 배율 1.0–1.45). PPTX로 옮길 때는 파워포인트가 글줄 기준선을 줄 높이의 75% 지점에 놓는다는 보정값을 재서 맞췄고, 파워포인트가 그린 화면을 HTML과 겹쳐 비교했다(글자가 다른 쪽 0).
+- PPTX의 넘침은 PowerPoint COM으로 잰다: `TextFrame2.BoundHeight`를 상자 높이와 비교해 넘침을 수치로 잡았다. 코드 상자의 약 2–5pt 초과는 측정 인공물로 판정해 허용했다 — 측정에도 허용 오차를 정해 둔다.
 
 ## 출처
 
-- [[2026-07-16 command-nameclearcommand-name command-messageclearcommand-me (224d8bea)]]
-- [[2026-11-02 해당 폴거 정보 읽고 우리가 이번에 상시 커피챗을 개설하려는데 공식 웹에서 이를 받으려고 해. 루트 폴더에 (8597bfd5)]]
-- [[2026-11-06 ide_opened_fileThe user opened the file cUsersUSERDesktop모프 (bff996c4)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 224d8bea, 8597bfd5, bff996c4).
+- 비공개 Claude Code 세션 로그에서 보강 (세션 1b699272, bff996c4).
 - 관련: [[접근성 대비는 계산으로 검증하지 눈으로 판단하지 않는다]]

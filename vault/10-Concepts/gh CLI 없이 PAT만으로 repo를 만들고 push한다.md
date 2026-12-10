@@ -8,8 +8,9 @@ publish: true
 lang: ko
 translation: en/10-Concepts/Create-and-Push-a-GitHub-Repo-With-Only-a-PAT
 created: 2026-08-04
-sources:
-  - "[[2026-07-11 command-namemodelcommand-name command-messagemodelcommand-me (907a6c84)]]"
+sessions:
+  - 907a6c84
+sources: []
 ---
 
 ## 한 줄 요약
@@ -27,5 +28,5 @@ gh CLI가 없어도 PAT 하나로 repo 생성부터 push까지 가능하다 — 
 
 ## 출처
 
-- [[2026-07-11 command-namemodelcommand-name command-messagemodelcommand-me (907a6c84)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 907a6c84).
 - 관련: [[채팅에 붙여넣은 시크릿은 세션 로그에 영구 보존된다]]

@@ -8,8 +8,9 @@ publish: true
 lang: ko
 translation: en/10-Concepts/Sorting-by-a-Sum-Aggregate-Lets-Duplicate-Rows-Inflate-Rankings
 created: 2026-10-05
-sources:
-  - "[[2026-09-19 현재까지의 제출물 기록 로그가 깃헙에 제대로 표시되지 않는 것 같은데 확인해봐 (73cbd439)]]"
+sessions:
+  - 73cbd439
+sources: []
 ---
 
 ## 한 줄 요약
@@ -27,4 +28,4 @@ sources:
 
 ## 출처
 
-- [[2026-09-19 현재까지의 제출물 기록 로그가 깃헙에 제대로 표시되지 않는 것 같은데 확인해봐 (73cbd439)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 73cbd439).

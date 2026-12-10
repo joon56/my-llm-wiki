@@ -25,6 +25,7 @@ An agent's from-memory summary of "what I changed and what I checked" will miss 
 - Check narrative claims against the original as well: "previous behavior" descriptions in the report were compared with the pre-refactor backup, and line numbers and test-spec tables were extracted from the source rather than copied by hand.
 - Back negative claims ("I never deleted it") with evidence: for a zip that disappeared, the command history was first checked for any deletion, then the file was located (the user had moved it to another folder).
 - The format that stuck: end each report with a "not requested" section and the path of the pre-change backup.
+- Status reports work the same way: "all 8 remaining forks stopped" turned into "the parallel forks all died" after a context compaction. When the user asked how many, re-reading the records corrected it to 8 of 13 stopped and 5 completed. Take counts and completion states from the completion notifications and the transcript, not from the compacted summary.
 
 ## Sources
 

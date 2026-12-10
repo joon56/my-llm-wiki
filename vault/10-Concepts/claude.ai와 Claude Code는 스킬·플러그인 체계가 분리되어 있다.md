@@ -8,10 +8,11 @@ publish: true
 lang: ko
 translation: en/10-Concepts/claude.ai-and-Claude-Code-Have-Separate-Skill-and-Plugin-Systems
 created: 2026-07-26
-sources:
-  - "[[2026-07-15 로컬 Claude 코드 스킬 로드하기 (894f7060)]]"
-  - "[[2026-07-03 Claude에서 caveman skill 사용하기 (cf5f7202)]]"
-  - "[[2026-11-06 ide_opened_fileThe user opened the file cUsersUSERDesktop모프 (bff996c4)]]"
+sessions:
+  - 894f7060
+  - cf5f7202
+  - bff996c4
+sources: []
 ---
 
 ## 한 줄 요약
@@ -30,6 +31,4 @@ claude.ai(웹/데스크톱)와 로컬 Claude Code는 **완전히 분리된 샌�
 
 ## 출처
 
-- [[2026-07-15 로컬 Claude 코드 스킬 로드하기 (894f7060)]]
-- [[2026-07-03 Claude에서 caveman skill 사용하기 (cf5f7202)]]
-- [[2026-11-06 ide_opened_fileThe user opened the file cUsersUSERDesktop모프 (bff996c4)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 894f7060, cf5f7202, bff996c4).

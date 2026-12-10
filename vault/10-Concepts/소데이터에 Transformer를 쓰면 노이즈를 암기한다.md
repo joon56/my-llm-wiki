@@ -8,8 +8,9 @@ publish: true
 lang: ko
 translation: en/10-Concepts/Transformers-on-Small-Data-Memorize-Noise
 created: 2026-08-04
-sources:
-  - "[[2026-07-09 command-nameclearcommand-name command-messageclearcommand-me (53e8d9be)]]"
+sessions:
+  - 53e8d9be
+sources: []
 ---
 
 ## 한 줄 요약
@@ -27,5 +28,5 @@ sources:
 
 ## 출처
 
-- [[2026-07-09 command-nameclearcommand-name command-messageclearcommand-me (53e8d9be)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 53e8d9be).
 - 관련: [[train-val 지표 갭이 과적합의 신호다]]

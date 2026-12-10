@@ -8,8 +8,9 @@ publish: true
 lang: ko
 translation: en/10-Concepts/Why-High-Contrast-Brutalist-UI-Does-Not-Suit-Long-Form-Content
 created: 2026-07-26
-sources:
-  - "[[2026-07-26 내가 현재 obsidian과 다른 툴이 더 있으면 동원해서 나만의 LLM WIKI를 만드는 프로젝트를 하려 (b5744a1f)]]"
+sessions:
+  - b5744a1f
+sources: []
 ---
 
 ## 한 줄 요약
@@ -30,5 +31,5 @@ sources:
 
 ## 출처
 
-- [[2026-07-26 내가 현재 obsidian과 다른 툴이 더 있으면 동원해서 나만의 LLM WIKI를 만드는 프로젝트를 하려 (b5744a1f)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 b5744a1f).
 - 관련: [[접근성 대비는 계산으로 검증하지 눈으로 판단하지 않는다]]

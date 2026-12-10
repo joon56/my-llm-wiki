@@ -25,6 +25,7 @@ Code that must run after being pasted into someone else's IDE should not depend 
 - Judge "build succeeded" by its artifacts: the problem only showed up because the clean build produced no executable — the script-generated .sln lacked its configuration-mapping section, so nothing was built. Check that the exe exists and that its outputs hash correctly.
 - Verify environment claims against the toolset: "I installed VS2022" turned out to be VS2026 (v145) only, because the official default download had moved to the newest major version. Installing through a version-pinned link or a winget ID and then confirming the v143 toolset fixed it.
 - Reproduce guides with the defaults users actually click through: "leave the location at its default" put the test project next to the main folder instead of inside it, which broke the `../` include. Recreating the user's layout in a copy confirmed the cause before the guide was fixed. The IDE's paste auto-format only changes whitespace (one Ctrl+Z right after pasting undoes it).
+- Archives need a portability check too: do not build a zip meant to be extracted on another OS with Windows PowerShell's `Compress-Archive`, which wrote backslashes into the entry paths; the zip for an online LaTeX editor was rebuilt with Python's `zipfile`.
 
 ## Sources
 

@@ -24,6 +24,7 @@ If conditions the sensors cannot record (when the music started, which song came
 - Remedy: collect unobservable conditions as per-trial fields on the log sheet (first song, playback moment, times the phone was touched). Mark cells filled from defaults or the schedule as assumptions and ask the person who ran the trial to confirm them, and write any correction rule before looking at results (here: set the playback moment to each trial's detected departure time).
 - For anything the signal does record, trust the signal over hand-copied values: exported file names carry UTC times, so copying them dates morning recordings to the previous day, and one teammate renamed files to condition names before uploading. Files were therefore linked by the start epoch stored inside each recording and the log-sheet time (±90 s), not by name.
 - Convenience bulk values are planned values too: a proposal to set every log-sheet start time to "19:00" was declined because it contradicted the actual start times (the time cross-check would fail). Past temperatures with no observed value were left blank — a blank beats a plausible number.
+- Recorded conditions turn into planned values too if nobody cross-checks them: summary sentences for a talk or report (such as "every trial ran under the same conditions") are written only after checking them against the location and time records, not against the plan.
 
 ## Sources
 

@@ -8,8 +8,9 @@ publish: true
 lang: ko
 translation: en/10-Concepts/superpowers-Is-a-Work-Habit,-GSD-Is-a-Project-Framework
 created: 2026-10-05
-sources:
-  - "[[2026-09-05 최근에 설치한 get shit done 스킬과 기존의 superpowers 스킬이 겹치는 부분이 있다고 말했 (83d63dca)]]"
+sessions:
+  - 83d63dca
+sources: []
 ---
 
 ## 한 줄 요약
@@ -28,5 +29,5 @@ sources:
 
 ## 출처
 
-- [[2026-09-05 최근에 설치한 get shit done 스킬과 기존의 superpowers 스킬이 겹치는 부분이 있다고 말했 (83d63dca)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 83d63dca).
 - 관련: [[유사 도구의 역할 중복은 산출물 성격으로 판별한다]], [[단일 원본에서 파생물을 생성하는 데이터 아키텍처]], [[스킬 선택 경쟁은 에러 없는 확률 게임이다]]

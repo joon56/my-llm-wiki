@@ -8,8 +8,9 @@ publish: true
 lang: ko
 translation: en/10-Concepts/Wrap-SQL-Scripts-in-a-Transaction-to-Surface-the-First-Error
 created: 2026-07-26
-sources:
-  - "[[2026-07-16 ide_opened_fileThe user opened the file chealthcaredocsDATA_ (261ec49a)]]"
+sessions:
+  - 261ec49a
+sources: []
 ---
 
 ## 한 줄 요약
@@ -25,4 +26,4 @@ sources:
 
 ## 출처
 
-- [[2026-07-16 ide_opened_fileThe user opened the file chealthcaredocsDATA_ (261ec49a)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 261ec49a).

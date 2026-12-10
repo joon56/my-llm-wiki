@@ -7,8 +7,9 @@ publish: true
 lang: ko
 translation: en/10-Concepts/External-URL-References-in-CLAUDE.md-Are-Not-Auto-Loaded
 created: 2026-07-26
-sources:
-  - "[[2026-07-16 command-messageandrej-karpathy-skillskarpathy-guidelinescomm (bbe5b12c)]]"
+sessions:
+  - bbe5b12c
+sources: []
 ---
 
 ## 한 줄 요약
@@ -26,4 +27,4 @@ CLAUDE.md에 "이 URL을 참고하라"고 링크를 적어도 Claude Code가 세
 
 ## 출처
 
-- [[2026-07-16 command-messageandrej-karpathy-skillskarpathy-guidelinescomm (bbe5b12c)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 bbe5b12c).

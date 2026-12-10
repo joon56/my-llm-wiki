@@ -24,6 +24,7 @@ If the reference used to check a sensor or model output is produced **by the sam
 - Give every metric its own independent reference: step detection against exactly 100 counted steps (±2 allowed), beat synchronization against a walk paced by a metronome (a known input), and segment speed as map distance ÷ the time taken to cross the segment.
 - Wearable event detection has the same structure: a smartwatch pull-detection app is scored against an observer's manual button presses, matched to automatic detections within a ±2 s window, yielding sensitivity and specificity. Labels derived from the detector's own output cannot serve as the reference.
 - Generalization: the first question in designing any validation is "which error sources does this reference share with the value under test?" It is the same principle as never evaluating a model on labels that model produced.
+- Generated data needs an outside reference too: apart from the project's own checks, 573 generated FHIR resources were validated against the official R4 JSON Schema and 20 generated dose reports (RDSR) against an IOD validator built from the standard's text, both with zero errors — checks written by the same hand as the generator share its misreadings.
 
 ## Sources
 

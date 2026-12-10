@@ -8,9 +8,10 @@ publish: true
 lang: ko
 translation: en/10-Concepts/Compare-Small-Data-Neural-Nets-With-Multi-Seed-Averages
 created: 2026-08-04
-sources:
-  - "[[2026-07-09 분석은 목요일 강의한 딥러닝 코드를 이용해서, 일부 하이퍼파라메터 및 데이터 입력 부분만 고치고, 세부적인 (acd3615e)]]"
-  - "[[2026-10-26 현재 나는 NeurIPS 2026 Competition AIMO Interpretability Challen (37f87da4)]]"
+sessions:
+  - acd3615e
+  - 37f87da4
+sources: []
 ---
 
 ## 한 줄 요약
@@ -29,6 +30,5 @@ sources:
 
 ## 출처
 
-- [[2026-07-09 분석은 목요일 강의한 딥러닝 코드를 이용해서, 일부 하이퍼파라메터 및 데이터 입력 부분만 고치고, 세부적인 (acd3615e)]]
-- [[2026-10-26 현재 나는 NeurIPS 2026 Competition AIMO Interpretability Challen (37f87da4)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 acd3615e, 37f87da4).
 - 관련: [[결합 검정 유의성과 개별 계수 유의성은 다르다]]

@@ -25,8 +25,10 @@ In a multi-step pipeline, if only the "mark done" step is skipped, **the status 
 - The root structure: writing outputs (notes) and updating the ledger (source status, backlinks) are separate steps, so if a session ends after the first, the status stays wrong. The ledger lived in a local archive that git does not track, so history could not reveal it either.
 - Principle: a status flag is a cache, not the truth. Decide "already processed?" from evidence on the output side (back-searching the input ID, presence of the output file), and mark completion in the same step that writes the output — ideally in the same commit.
 - Order of checks: before producing candidates, (1) back-search the input IDs and (2) check for conceptual duplicates among existing outputs; ask the user only after that.
+- Judge a stopped worker's progress by its outputs too: the 8 forks that died on the quota limit were not regenerated wholesale as "failed"; the disk was checked first. Seven had nearly all their pieces (text, scripts, checks) in place and passed the build, computation, and lint checks. What remained was 3 screen-check failures in one step and 2 missing errata notes; only the largest step was unfinished.
+- Pin down the rework scope from the records as well: asked to "fill in what was left undone", the subagent transcripts were analyzed instead of regenerating everything. That located the skipped stage (the final "read through as a learner and check the captures" step in the instructions) and the places another model had edited. Re-checking only those 8 steps for that stage cost about 1/15 of the original work and fixed 5 sentence errors. Background: [[Parallel Forks Copy the Parent Context and Model but Share One Quota]].
 
 ## Sources
 
 - Distilled from private Claude Code session logs (not published).
-- Related: [[The Recursive Contamination Trap of Tools That Consume Their Own Logs]], [[Fire-and-Forget Hooks Fail Silently]], [[Generate Change Reports From the Diff, Not From Memory]]
+- Related: [[The Recursive Contamination Trap of Tools That Consume Their Own Logs]], [[Fire-and-Forget Hooks Fail Silently]], [[Generate Change Reports From the Diff, Not From Memory]], [[Parallel Forks Copy the Parent Context and Model but Share One Quota]]

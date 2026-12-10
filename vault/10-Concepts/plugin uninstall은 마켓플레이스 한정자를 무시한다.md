@@ -8,8 +8,9 @@ publish: true
 lang: ko
 translation: en/10-Concepts/plugin-uninstall-Ignores-the-Marketplace-Qualifier
 created: 2026-08-04
-sources:
-  - "[[2026-07-15 ~.claudeskills 와 .claudeskills 안에 있는 스킬 폴더 목록과 각 SKILL.md 파일 (b9221c3a)]]"
+sessions:
+  - b9221c3a
+sources: []
 ---
 
 ## 한 줄 요약
@@ -26,4 +27,4 @@ sources:
 
 ## 출처
 
-- [[2026-07-15 ~.claudeskills 와 .claudeskills 안에 있는 스킬 폴더 목록과 각 SKILL.md 파일 (b9221c3a)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 b9221c3a).

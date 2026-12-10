@@ -8,10 +8,11 @@ publish: true
 lang: ko
 translation: en/10-Concepts/Fire-and-Forget-Hooks-Fail-Silently
 created: 2026-08-04
-sources:
-  - "[[2026-07-14 agentmemory라는 skill 사용법 알려줘 (f2bdfc8c)]]"
-  - "[[2026-08-30 llm-wiki 업데이트 한 번 하자 (8188f73d)]]"
-  - "[[2026-11-02 해당 폴거 정보 읽고 우리가 이번에 상시 커피챗을 개설하려는데 공식 웹에서 이를 받으려고 해. 루트 폴더에 (8597bfd5)]]"
+sessions:
+  - f2bdfc8c
+  - 8188f73d
+  - 8597bfd5
+sources: []
 ---
 
 ## 한 줄 요약
@@ -31,7 +32,5 @@ sources:
 
 ## 출처
 
-- [[2026-07-14 agentmemory라는 skill 사용법 알려줘 (f2bdfc8c)]]
-- [[2026-08-30 llm-wiki 업데이트 한 번 하자 (8188f73d)]]
-- [[2026-11-02 해당 폴거 정보 읽고 우리가 이번에 상시 커피챗을 개설하려는데 공식 웹에서 이를 받으려고 해. 루트 폴더에 (8597bfd5)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 f2bdfc8c, 8188f73d, 8597bfd5).
 - 관련: [[자기 로그를 다루는 도구의 재귀 오염 함정]], [[Windows에서 bash를 거치는 경로·스크립트는 조용히 변형된다]]

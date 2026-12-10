@@ -25,8 +25,10 @@ Even when the measurement method has been validated, **an individual trial can s
 - "Is the method valid?" and "is this trial intact?" are different questions: even if the method was confirmed earlier, recording gaps, sync-marker counts, step counts, and cycle counts must be checked per trial. Above all, cross-check any baseline trial that drives later stimuli against the sensor value before moving on.
 - Look at the raw signal before an automatic "redo": the sync jumps were present in the raw signal of all 30 trials, yet the detector caught exactly three in only 11; one pendulum recording came out as 7 cycles because the analysis cut the swing short, while the signal showed about 14. If it is a detector failure rather than a performance failure, the answer is fixing the detector (with separate approval), not re-measuring.
 - Say nothing about results in the field: knowing hypothesis results, stage summaries, or synchronization metrics mid-collection changes how the next trials are performed. Field replies carry integrity verdicts only.
+- The ~4% mismatch above turned out to be parallax: steps were counted over the real segment, but time was taken over a segment that looked shorter from the side camera, so numerator and denominator covered different stretches. Cause and fix: [[Timing Between On-Screen Markers Is Off by Parallax - Put Markers on the Line of Motion]].
+- A trial re-measured without video becomes a gap in later video-based checks: add "video: yes/no" to each trial's one-line field verdict.
 
 ## Sources
 
 - Distilled from private Claude Code session logs (not published).
-- Related: [[Messenger Transfers Change Video FPS - Verify Frames Against a Filmed Clock]], [[Mark Sensor Recordings With Body Actions, Not Device Handling]], [[Verify Backup Creation Immediately After Running a Destructive Script]]
+- Related: [[Messenger Transfers Change Video FPS - Verify Frames Against a Filmed Clock]], [[Mark Sensor Recordings With Body Actions, Not Device Handling]], [[Verify Backup Creation Immediately After Running a Destructive Script]], [[Timing Between On-Screen Markers Is Off by Parallax - Put Markers on the Line of Motion]]

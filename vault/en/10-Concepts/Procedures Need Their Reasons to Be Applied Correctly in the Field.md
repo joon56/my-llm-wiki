@@ -24,6 +24,7 @@ When a procedure or an answer says only *what* and leaves out *why*, **people ge
 - Answers built on document IDs lose the big picture: after a run of replies citing decision and check numbers, the request came: "I don't understand the whole thing — draw it like a map." A one-page HTML map of each experiment's purpose, hypotheses, measurements, and theory links followed, with chips separating measured / computed / documented / opinion / not yet known.
 - The same correction in another project: a team-facing status explanation of an app was called "too technical" and was rewritten as one-line definition → what it measures → what changed this time → principles → status → what teammates can do now.
 - Field versions change form too: short lines that paste into a phone's notes app, in the order things happen (before leaving → recordings ①②③ → after returning), with one rule on top ("never take the phone out while recording").
+- Study material works the same way: after the feedback "I can't just memorize things one-way", each chapter got 9–12 boxes with a one-line "why bother doing X?" question and a one- or two-sentence answer, concentrated in the sections marked for the exam. Figures in the summary tables got a "← reason" line, hidden together with the answers in self-test mode, and places that already gave a reason were skipped to keep the length in check.
 
 ## Sources
 

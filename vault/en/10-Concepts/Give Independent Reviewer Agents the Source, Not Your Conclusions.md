@@ -25,8 +25,11 @@ Tests, coverage and mutants all encode the author's assumptions — **give a sep
 - Give reviewers their own isolated build tooling so they never touch the working tree; while reviews run, the main session does non-overlapping work such as report tooling.
 - Re-check findings against the source and the code: of six findings, only one real defect plus some wording and comment fixes were applied; two were rejected with reasons. A claimed textbook error was accepted only after opening the original slide.
 - State truthfully who reviewed: a report draft saying "handed to another reviewer" was corrected to "reviewed by a sub-agent of an AI coding tool" — it must not read as if a person did the review.
+- Give reviewer agents a time cap too: a test-quality review still running after an hour and a half was asked to "wrap up the report with what you have found so far", and the five test gaps in that report went into both the tests and the mutant list. A report-versus-code review confirmed that all 41 line numbers and figures matched, yet still found nine sentences that were wrong or loose — the numbers can be right while the sentences are separately wrong.
+- Reviewers do not know facts that exist only in the conversation: a reviewer flagged several facts the user had confirmed only in chat as "unsupported". They were kept because the evidence was in the conversation, and from the next review on, facts received in conversation were written into a fact file and handed over with the material.
+- Parallel writers are independent readers too: per-chapter forks read the source differently from a summary page the main session had written on its own, in two places, and checking the original slides showed the summary was wrong both times. Settle disagreements against the source, not by majority. Related: [[Parallel-Written Sections Pass Alone Yet Contradict Each Other - Collect Cross-Boundary Claims]].
 
 ## Sources
 
 - Distilled from private Claude Code session logs (not published).
-- Related: [[Split Web Research Into Verifier and Discovery Agents]], [[Coverage Proves Execution, Mutation Proves Checking]], [[A Validation Reference Must Come From a Source Independent of What It Checks]]
+- Related: [[Split Web Research Into Verifier and Discovery Agents]], [[Coverage Proves Execution, Mutation Proves Checking]], [[A Validation Reference Must Come From a Source Independent of What It Checks]], [[Parallel-Written Sections Pass Alone Yet Contradict Each Other - Collect Cross-Boundary Claims]]

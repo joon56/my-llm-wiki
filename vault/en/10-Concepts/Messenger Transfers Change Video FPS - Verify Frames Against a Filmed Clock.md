@@ -24,6 +24,8 @@ Video that passes through a messenger app **comes out with a different container
 - Telling the cause: an original .MOV turning into .mp4, a lower fps, and slow motion baked into a normal file are the fingerprints of re-encoding. Sensor zips sent through the same messenger were only renamed (`TalkFile_…zip.zip`) and opened fine — generic files pass through untouched, media gets transformed.
 - Cables have their own trap: with the iPhone's transfer setting on "Automatic", the copy broke off mid-conversion, leaving a 30 MB file without its trailing playback index (moov) or a 160×90 preview JPEG (7 KB) carrying a .MOV name. Switch to "Keep Originals"; if the problem persists, replug and tap "Trust" or use the OS photo import. Compare the received file size with the size on the device.
 - Rules: move analysis footage as original files rather than through messengers, and do not delete originals from the capture device until the fps is verified. Check the first transferred file right away instead of trusting a memory that "files from that app opened fine before." The AAE sidecar of a slow-motion clip only marks the slowed section and is not needed.
+- Even original slow-motion files have uneven frame spacing: in 240 fps originals the interval between frames occasionally doubled, so flight time was measured from frame timestamp differences rather than frame counts. Device-made edits (30 fps renders) were told apart from the originals and left out.
+- Lighting flicker also disturbs frame-level measurement: frame brightness alternated by 1.3x every other frame, so detection missed single frames. Dividing by each frame's brightness normalized it, and changing the threshold was confirmed to move flight times by no more than 5 ms.
 
 ## Sources
 

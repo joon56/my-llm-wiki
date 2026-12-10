@@ -9,11 +9,12 @@ publish: true
 lang: ko
 translation: en/10-Concepts/Parallelize-ML-Experiments-With-Background-Execution
 created: 2026-08-04
-sources:
-  - "[[2026-07-09 분석은 목요일 강의한 딥러닝 코드를 이용해서, 일부 하이퍼파라메터 및 데이터 입력 부분만 고치고, 세부적인 (acd3615e)]]"
-  - "[[2026-10-26 현재 나는 NeurIPS 2026 Competition AIMO Interpretability Challen (37f87da4)]]"
-  - "[[2026-11-03 ide_opened_fileThe user opened the file cUsersUSERDesktophan (cf9e06de)]]"
-  - "[[2026-11-08 ide_opened_fileThe user opened the file cUsersUSERDesktopSim (b8b9cbba)]]"
+sessions:
+  - acd3615e
+  - 37f87da4
+  - cf9e06de
+  - b8b9cbba
+sources: []
 ---
 
 ## 한 줄 요약
@@ -34,8 +35,5 @@ Claude Code Bash의 `run_in_background`로 오래 걸리는 학습·스윕 잡�
 
 ## 출처
 
-- [[2026-07-09 분석은 목요일 강의한 딥러닝 코드를 이용해서, 일부 하이퍼파라메터 및 데이터 입력 부분만 고치고, 세부적인 (acd3615e)]]
-- [[2026-10-26 현재 나는 NeurIPS 2026 Competition AIMO Interpretability Challen (37f87da4)]]
-- [[2026-11-03 ide_opened_fileThe user opened the file cUsersUSERDesktophan (cf9e06de)]]
-- [[2026-11-08 ide_opened_fileThe user opened the file cUsersUSERDesktopSim (b8b9cbba)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 acd3615e, 37f87da4, cf9e06de, b8b9cbba).
 - 관련: [[백그라운드 종료 보고는 포트 확인으로 검증해야 한다]]

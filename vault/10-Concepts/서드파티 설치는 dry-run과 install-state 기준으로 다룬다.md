@@ -9,8 +9,9 @@ publish: true
 lang: ko
 translation: en/10-Concepts/Handle-Third-Party-Installs-via-Dry-Run-and-Install-State
 created: 2026-08-04
-sources:
-  - "[[2026-07-15 claude-code-skills-guide.md 읽고, 지금 설치 안 된 taste-skill Matt P (4a82016f)]]"
+sessions:
+  - 4a82016f
+sources: []
 ---
 
 ## 한 줄 요약
@@ -27,5 +28,5 @@ sources:
 
 ## 출처
 
-- [[2026-07-15 claude-code-skills-guide.md 읽고, 지금 설치 안 된 taste-skill Matt P (4a82016f)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 4a82016f).
 - 관련: [[이름 충돌은 우선순위 파악 대신 rename으로 푼다]]

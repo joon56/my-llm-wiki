@@ -7,9 +7,10 @@ publish: true
 lang: ko
 translation: en/10-Concepts/Client-Persisted-IDs-Are-Immutable-Contracts
 created: 2026-07-26
-sources:
-  - "[[2026-07-24 이 폴더에 master_files 폴더 안에 3가지 파일이 들어 있어. 모두 IT 관련 대외 활동에 대한 실 (192be639)]]"
-  - "[[2026-11-06 ide_opened_fileThe user opened the file cUsersUSERDesktop모프 (bff996c4)]]"
+sessions:
+  - 192be639
+  - bff996c4
+sources: []
 ---
 
 ## 한 줄 요약
@@ -29,6 +30,5 @@ sources:
 
 ## 출처
 
-- [[2026-07-24 이 폴더에 master_files 폴더 안에 3가지 파일이 들어 있어. 모두 IT 관련 대외 활동에 대한 실 (192be639)]]
-- [[2026-11-06 ide_opened_fileThe user opened the file cUsersUSERDesktop모프 (bff996c4)]]
+- 비공개 Claude Code 세션 로그에서 정제 (세션 192be639, bff996c4).
 - 관련: [[단일 원본에서 파생물을 생성하는 데이터 아키텍처]]
