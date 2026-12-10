@@ -258,14 +258,27 @@ def is_curated(note: Path) -> bool:
                for line in head.splitlines())
 
 
+def resolve_target(sess: dict, out_root: Path) -> Path | None:
+    """Path for this session's note, or None when a curated copy exists.
+
+    A session is matched by its id suffix anywhere under out_root, so a session
+    resumed from a different working directory updates its existing note instead
+    of spawning a duplicate in a new project folder.
+    """
+    existing = sorted(Path(out_root).rglob(f"*({sess['session_id'][:8]}).md"))
+    if any(is_curated(p) for p in existing):
+        return None
+    return existing[0] if existing else note_target(sess, Path(out_root))
+
+
 def convert_one(jsonl_path: Path, out_root: Path,
                 max_chars: int = 40000, min_prompts: int = 1) -> Path | None:
     """단일 세션 변환. 훅(archive_session.py)에서 사용. 조건 미달 또는 정제된 노트면 None."""
     sess = parse_session(Path(jsonl_path))
     if not sess or sess["n_user"] < min_prompts:
         return None
-    target = note_target(sess, Path(out_root))
-    if is_curated(target):
+    target = resolve_target(sess, Path(out_root))
+    if target is None:
         return None
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(render_note(sess, max_chars), encoding="utf-8")
@@ -330,8 +343,8 @@ def main() -> int:
             skipped += 1
             continue
 
-        target = note_target(sess, out)
-        if is_curated(target):
+        target = resolve_target(sess, out)
+        if target is None:
             skipped += 1
             continue
 

@@ -26,7 +26,7 @@ Claude Code 세션은 자동 아카이브되고, `/distill` 루틴이 재사용 
 ```mermaid
 flowchart LR
     A["Claude Code 세션"] -->|"SessionEnd 훅 (자동)"| B["90-Archive/\nstatus: raw"]
-    B -->|"/distill (주 1회)"| C["10-Concepts/\n개념 노트"]
+    B -->|"/distill"| C["10-Concepts/\n개념 노트"]
     C -->|"publish: true"| D["git push"]
     D --> E{"secret_scan"}
     E -->|"HIGH 0"| F["Quartz 빌드"]
@@ -34,7 +34,7 @@ flowchart LR
     F --> G["GitHub Pages 🌐"]
 ```
 
-세 개의 층: **원본 아카이브**(자동 수집, 절대 비공개) → **개념 노트**(사람이 정제) → **MOC**(주제별 지도). 로그가 아니라 로그에서 뽑은 결론이 위키다.
+세 개의 층: **원본 아카이브**(자동 수집, 절대 비공개) → **개념 노트**(Claude Code가 정제, 개인정보 게이트 통과분만) → **MOC**(주제별 지도). 로그가 아니라 로그에서 뽑은 결론이 위키다.
 
 ## 🗂 구조
 
@@ -59,7 +59,7 @@ LLM_WIKI/                        ← git 루트 (모노레포)
 │   ├── secret_scan.py           # 비밀정보 스캔 (CI 게이트 겸용)
 │   └── tests/                   # unittest 11개
 ├── _dropbox/                    ← claude.ai export 반입함 (git 제외) → /ingest
-├── .claude/commands/distill.md  # 주간 정제 루틴 커맨드
+├── .claude/commands/distill.md  # 무인 정제 루틴 커맨드 (상위 작업 폴더에서도 실행 가능)
 ├── .claude/commands/ingest.md   # claude.ai export 변환 루틴
 ├── .github/workflows/deploy.yml # 스캔 → 빌드 → Pages 배포
 └── docs/superpowers/            # 설계 스펙·구현 계획
@@ -134,20 +134,18 @@ py scripts/cc2obsidian.py --out vault/90-Archive/claude-sessions --min-prompts 3
 
 **데스크톱 앱/claude.ai** 대화는 로컬 로그가 없어 공식 데이터 내보내기로 들여온다: claude.ai → 설정 → 개인정보 → **데이터 내보내기** → 이메일로 받은 zip(또는 `conversations.json`)을 `_dropbox/`에 넣고 → `/ingest` 실행. 대화는 `vault/90-Archive/claudeai/`로 변환되고(`status: raw`, 반복 export 간 UUID 중복 제거), 성공 처리된 원본은 `_dropbox/`에서 삭제된다. 상세: `_dropbox/README.md`.
 
-### ⚗️ /distill — 주간 정제
+### ⚗️ /distill — 무인 정제
 
-`.claude/commands/distill.md` — `status: raw`인 최근 세션 노트를 읽고 재사용 가능한 교훈을 분류·승격한다.
+`.claude/commands/distill.md` + `scripts/distill_tool.py` — 로컬의 **모든 Claude Code 세션**을 스캔해 재사용 가능한 교훈을 개념 노트로 쓰고 배포까지 한다. 검수 단계 없음 — 개인정보 게이트만 통과하면 발행.
 
 | 단계 | 동작 | 안전장치 |
 |---|---|---|
-| 1 | 교훈 유/무 분류표만 제시 | 이 단계 파일 생성 금지 |
-| 2 | 교훈 없음 → `status: triaged` | — |
-| 3 | 교훈 있음 → 제목 후보 3개 제안 | **제목은 사용자가 확정** |
-| 4 | 확정분만 `10-Concepts/`에 생성 | `publish: false`로 시작 |
-| 5 | 원본 `status: distilled` + 역링크 | — |
-| 6 | 발행 승인 시 **영어판도 함께 생성** | KR/EN 토글 짝 연결 |
-
-한 번에 개념 노트 5개 초과 생성 금지.
+| 1 | 전 세션 아카이브 → `distill_tool.py scan`으로 분류(신규 / 정제 후 이어짐 / 완료) | 실행 중인 세션 제외 |
+| 2 | 병렬 에이전트가 경량 덤프를 읽고 KR + EN 노트 작성(`publish: true`) | 엄격한 개인정보 규칙, 출처는 세션 ID로만 |
+| 3 | 기존 노트 압축 보강, MOC 갱신 | 편집자 1명, 동시 수정 없음 |
+| 4 | 아카이브 노트 → `distilled` / `triaged` + 역링크 | 중복 사본 정리 |
+| 5 | `distill_tool.py check`(짝·링크·MOC·수식·PII + 로컬 비공개 용어 목록), 시크릿 스캔, 테스트, 로컬 Quartz 빌드 | 하나라도 실패하면 push 중단 |
+| 6 | 커밋 + push → Pages 배포, 라이브 페이지 확인 | — |
 
 ## 🔒 Secret 스캔
 
@@ -183,7 +181,7 @@ cd scripts && py -m unittest
 |---|---|
 | Dataview 표가 사이트에 안 보임 | **정상.** Dataview는 Obsidian 전용 — 렌더 결과는 Obsidian에서 확인 |
 | cc2obsidian 파싱 에러 다수 | JSONL 트랜스크립트 포맷은 **비공식**, 버전마다 변동 가능. `--debug`로 확인 후 다수 실패 시 `/export`로 우회 |
-| 노트 제목이 UUID | 세션에 요약이 없는 경우. 정상 — `/distill` 단계에서 사람이 제목을 다시 붙임 |
+| 노트 제목이 UUID | 세션에 요약이 없는 경우. 정상 — 개념 노트 제목은 `/distill` 단계에서 정해진다 |
 | 노트가 너무 김 | `cc2obsidian.py --max-chars 15000`으로 재변환 |
 | 90-Archive가 사이트에 보임 | 있어선 안 됨. `site/quartz.config.ts`의 `ignorePatterns`에 `"90-Archive"` 확인 후 `grep -ril "90-Archive" site/public/`으로 검증 |
 | secret_scan이 키를 못 잡음 | 알려진 형식만 커버하는 휴리스틱 — 완전 보증 아님. 커밋 전 육안 확인 습관화 |

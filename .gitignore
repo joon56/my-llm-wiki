@@ -19,3 +19,6 @@ vault/90-Archive/claude-sessions/*
 # claude.ai export 반입함 (원본은 로컬 전용)
 _dropbox/*
 !_dropbox/README.md
+
+# Local-only privacy term list for distill_tool.py check
+_private/

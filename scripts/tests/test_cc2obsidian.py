@@ -41,6 +41,26 @@ class TestConvertOne(unittest.TestCase):
             self.assertEqual(convert_one(FIXTURE, Path(td)), out)
             self.assertNotIn("stale", out.read_text(encoding="utf-8"))
 
+    def test_moved_note_is_reused_by_session_id(self):
+        # A resumed session whose cwd changed must not create a second note.
+        with tempfile.TemporaryDirectory() as td:
+            first = convert_one(FIXTURE, Path(td))
+            moved = Path(td) / "other-project" / first.name
+            moved.parent.mkdir()
+            first.rename(moved)
+            self.assertEqual(convert_one(FIXTURE, Path(td)), moved)
+            self.assertEqual(len(list(Path(td).rglob("*.md"))), 1)
+
+    def test_curated_copy_elsewhere_blocks_rewrite(self):
+        with tempfile.TemporaryDirectory() as td:
+            first = convert_one(FIXTURE, Path(td))
+            moved = Path(td) / "other-project" / first.name
+            moved.parent.mkdir()
+            first.rename(moved)
+            moved.write_text("---\nstatus: distilled\n---\nkept", encoding="utf-8")
+            self.assertIsNone(convert_one(FIXTURE, Path(td)))
+            self.assertEqual(len(list(Path(td).rglob("*.md"))), 1)
+
     def test_curated_note_is_preserved(self):
         with tempfile.TemporaryDirectory() as td:
             out = convert_one(FIXTURE, Path(td))

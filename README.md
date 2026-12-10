@@ -26,7 +26,7 @@ Claude Code sessions are archived automatically; a `/distill` routine promotes o
 ```mermaid
 flowchart LR
     A["Claude Code session"] -->|"SessionEnd hook (auto)"| B["90-Archive/\nstatus: raw"]
-    B -->|"/distill (weekly)"| C["10-Concepts/\nconcept notes"]
+    B -->|"/distill"| C["10-Concepts/\nconcept notes"]
     C -->|"publish: true"| D["git push"]
     D --> E{"secret_scan"}
     E -->|"HIGH 0"| F["Quartz build"]
@@ -34,7 +34,7 @@ flowchart LR
     F --> G["GitHub Pages 🌐"]
 ```
 
-Three layers: **raw archive** (auto-collected, never published) → **concept notes** (human-distilled) → **MOC** (topic maps). The wiki is the conclusions extracted from the logs, not the logs themselves.
+Three layers: **raw archive** (auto-collected, never published) → **concept notes** (distilled by Claude Code, privacy-gated) → **MOC** (topic maps). The wiki is the conclusions extracted from the logs, not the logs themselves.
 
 ## 🗂 Structure
 
@@ -59,7 +59,7 @@ LLM_WIKI/                        ← git root (monorepo)
 │   ├── secret_scan.py           # secret scanner (doubles as CI gate)
 │   └── tests/                   # 11 unit tests
 ├── _dropbox/                    ← drop claude.ai exports here (gitignored) → /ingest
-├── .claude/commands/distill.md  # weekly distill routine command
+├── .claude/commands/distill.md  # unattended distill routine (also runnable from the parent workspace)
 ├── .claude/commands/ingest.md   # claude.ai export converter routine
 ├── .github/workflows/deploy.yml # scan → build → Pages deploy
 └── docs/superpowers/            # design spec & implementation plan
@@ -134,20 +134,18 @@ py scripts/cc2obsidian.py --out vault/90-Archive/claude-sessions --min-prompts 3
 
 Claude **desktop app / claude.ai** conversations have no local logs, so they come in via the official data export: claude.ai → Settings → Privacy → **Export data** → drop the emailed zip (or `conversations.json`) into `_dropbox/` → run `/ingest`. Conversations are converted into `vault/90-Archive/claudeai/` (`status: raw`, deduplicated by UUID across repeated exports), then successfully processed files are removed from `_dropbox/`. See `_dropbox/README.md`.
 
-### ⚗️ /distill — weekly distillation
+### ⚗️ /distill — unattended distillation
 
-`.claude/commands/distill.md` — reads recent `status: raw` session notes and classifies/promotes reusable lessons.
+`.claude/commands/distill.md` + `scripts/distill_tool.py` — scans **every local Claude Code session**, writes concept notes for the reusable lessons, and deploys. No review step: privacy is the only gate.
 
 | Step | Action | Safeguard |
 |---|---|---|
-| 1 | present a lessons-found/none classification table | no files created at this stage |
-| 2 | no lessons → `status: triaged` | — |
-| 3 | lessons → propose 3 title candidates each | **the user confirms titles** |
-| 4 | create confirmed notes in `10-Concepts/` | starts as `publish: false` |
-| 5 | source note → `status: distilled` + backlink | — |
-| 6 | on publish approval, **create the English version too** | linked via KR/EN toggle |
-
-Never more than 5 concept notes per run.
+| 1 | archive all sessions; `distill_tool.py scan` classifies them (new / resumed since distilled / done) | the running session is excluded |
+| 2 | parallel agents read lean dumps and write KR + EN notes (`publish: true`) | strict privacy rules; sources cited by session id only |
+| 3 | condensed reinforcements for existing notes; MOCs updated | one editor, no concurrent edits |
+| 4 | archive notes → `distilled` / `triaged` + backlinks | duplicate copies removed |
+| 5 | `distill_tool.py check` (pairs, links, MOC, math, PII + local private-term list), secret scan, tests, local Quartz build | any failure blocks the push |
+| 6 | commit + push → Pages deploy, live page checked | — |
 
 ## 🔒 Secret scan
 
@@ -183,7 +181,7 @@ cd scripts && py -m unittest
 |---|---|
 | Dataview tables missing on the site | **Expected.** Dataview is Obsidian-only — view rendered results in Obsidian |
 | Many cc2obsidian parse errors | The JSONL transcript format is **unofficial** and may change between versions. Check with `--debug`; if failures are widespread, fall back to `/export` |
-| Note titles are UUIDs | Session had no summary. Expected — humans re-title during `/distill` |
+| Note titles are UUIDs | Session had no summary. Expected — concept-note titles are written during `/distill` |
 | Notes too long | Re-convert with `cc2obsidian.py --max-chars 15000` |
 | 90-Archive content visible on the site | Should never happen. Check `"90-Archive"` is in `ignorePatterns` in `site/quartz.config.ts`, then verify with `grep -ril "90-Archive" site/public/` |
 | secret_scan misses a key | It's a heuristic covering known formats only — not a guarantee. Eyeball before committing |
